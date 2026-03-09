@@ -1,0 +1,43 @@
+# Objective
+1) Make a new website in HTML/CSS/JS for "Pureals" on the domain pureals.dk
+2) Use your UI designer skills and the input from the designguide.txt and designexample.jpg
+- logos are in the assets folder
+3) Search and download additional relevant assets from the internet for images needed
+
+# Intro
+Find vejen tilbage til en smertefri hverdag – helt naturligt
+Hos Pureals forstår vi, hvor drænende det er at leve med smerter i hverdagen. Men vi ved også, at du ikke altid behøver at ty til stærk medicin eller kemi for at få det bedre. Vores tilgang er ærlig og bygger på én simpel filosofi: Vi bruger naturlige metoder, der rent faktisk virker.
+
+For at give dig den mest effektive smertelindring skræddersyr vi din behandling ved at kombinere det bedste fra velafprøvede og anerkendte behandlingsformer:
+
+Målrettet Fysioterapi: Genopbygger kroppens funktion, styrke og bevægelighed.
+
+Dybdegående Massage: Løsner stramme muskler, fjerner spændinger og øger blodgennemstrømningen.
+
+Balancerende Zoneterapi: Arbejder med kroppens nervesystem for at støtte dine egne naturlige helingsprocesser.
+
+Start med en professionel vurdering til særpris
+For at kunne hjælpe dig bedst muligt, starter vi altid med at finde roden til problemet. Lige nu tilbyder vi en grundig, faglig vurdering af dine smerter til halv pris, så du trygt kan tage det første skridt mod en hverdag uden smerter.
+
+Normalpris: 599,- DKK
+
+Din pris lige nu: Kun 299,- DKK
+
+# Story behind
+Historien bag Pureals: Fra personlig frustration til naturlig heling
+Velkommen til Pureals – din klinik for naturlig smertelindring, smukt forankret her på øen Als i Sønderjylland.
+
+Navnet Pureals er ikke tilfældigt valgt; det rummer hele essensen af vores tilgang. "Pure" repræsenterer det rene, det enkle og det naturlige. Det er vores faste overbevisning, at ægte lindring skabes med hænderne, ikke med kemi. "Als" er vores hjem og rødder, hvor den omkringliggende natur og ro danner de perfekte rammer for din behandling.
+
+En mission født ud af et ønske om at hjælpe
+Historien om Pureals begyndte med en dyb, personlig frustration for klinikkens grundlægger, Thomas. Han stod magtesløs på sidelinjen og så, hvordan hans egne forældre dagligt kæmpede med invaliderende smerter. Deres eneste udvej i det traditionelle system var at tage flere og flere smertestillende piller – en endeløs spiral, der dæmpede symptomerne i øjeblikket, men som aldrig tog fat om nældens rod eller gav dem deres livskvalitet tilbage.
+
+Thomas vidste, at der måtte findes en bedre vej. En vej uden bivirkninger og uden kemi.
+
+Uddannelsen bag resultaterne
+Dette vendepunkt ledte Thomas ud på en rejse for at forstå kroppens komplekse smertesystemer. Han specialiserede sig inden for Neuropathy – læren om holistiske og naturlige tilgange til kroniske smerter. Gennem sin uddannelse fik han en dyb forståelse for, hvordan nervesystemet, musklerne og leddene hænger sammen, og hvordan kroppen, når den får den rette manuelle behandling, besidder en fantastisk evne til at hele sig selv.
+
+Dit liv, uden smertestillende
+I dag er Pureals resultatet af den passion. Vi arbejder ud fra den overbevisning, at du ikke behøver at acceptere et liv styret af smerter og medicindåser. Ved hjælp af dybdegående, velafprøvede teknikker og manuel behandling guider Thomas og Pureals dig tilbage til en krop i balance.
+
+Vi tror på ærligt håndværk, helhedsorienteret behandling og frem for alt: at give dig friheden tilbage i din egen krop.

@@ -1,0 +1,49 @@
+Pureals Website Design Style Guide
+1. Brand Vibe & Aesthetic
+Keywords: Healing, organic, trustworthy, grounded, calming, premium.
+
+Overall Feel: The website should feel like a deep breath. It needs ample whitespace (using the light cream colors) so the user doesn't feel overwhelmed, which is crucial for people seeking pain relief.
+
+2. The Color System
+Backgrounds & Negative Space:
+
+Primary Background: Off-White / Cream (#F3EFEB). Use this for the main body of the website to keep it airy.
+
+Secondary Background: Light Beige / Sand (#E3D0C5). Use this to break up sections (e.g., behind the "About Us" or "Testimonials" sections).
+
+Typography & Branding:
+
+Primary Text & Logo Color: Dark Grey-Brown (#605752). Use this for all main headers, body text, and the logo. It is softer on the eyes than pure black, reducing visual strain.
+
+Interactive Elements (Buttons & Borders):
+
+Subtle Accents: Greige (#B4A9A1). Great for subtle borders around images or input fields in a contact form.
+
+Primary Call-to-Action (CTA): Warm Taupe (#946954). Use this for buttons like "Book Tid" (Book Appointment).
+
+Complementary Accent Colors (New):
+
+Healing Sage: Soft, muted green (#8F9C8B). Ties into the "natural" aspect of the leaf logo. Use sparingly for icons, checkmarks, or highlighting key wellness benefits.
+
+Calm Slate: A very muted, warm blue-grey (#8A939E). Excellent for secondary buttons or informational callout boxes.
+
+3. Typography Guidelines
+The logo features a clean, modern, geometric sans-serif font. The web fonts should match this to maintain a high-end feel.
+
+Headers (H1, H2, H3): Use a clean sans-serif like Montserrat, Poppins, or Outfit. Keep the font weight medium to semi-bold—nothing too heavy or aggressive.
+
+Body Text (Paragraphs): Use a highly legible, simple sans-serif like Open Sans or Inter. Ensure a generous line height (around 1.6) to make reading effortless for patients.
+
+4. UI (User Interface) & Visual Elements
+Shapes & Corners: Avoid sharp 90-degree angles. Use soft, rounded corners on buttons and image frames (e.g., a border-radius of 8px to 12px) to mimic the smooth curves of the Pureals leaf logo.
+
+Imagery Direction: * Use warm, naturally lit photography.
+
+Include subtle textures like linen, smooth stones, or out-of-focus nature backgrounds.
+
+Photos of people should feature relaxed faces, soft lighting, and perhaps the hands of a therapist doing gentle work. Avoid harsh clinical or "hospital" style imagery.
+
+Animations: Keep them incredibly subtle. A gentle "fade-in" as the user scrolls down the page is perfect. Avoid fast-moving or bouncing elements that could feel jarring.
+
+Inspired by:
+https://www.tiffanykenyondesign.com/blog-branding/color-palettes-medical-spa
